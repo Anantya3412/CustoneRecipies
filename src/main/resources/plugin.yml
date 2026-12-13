@@ -1,0 +1,26 @@
+name: CloverSMP-CustomRecipes
+version: 1.0.0
+main: com.cloversmp.customrecipes.CustomRecipesPlugin
+api-version: '1.21'
+author: CloverSMP
+description: Custom crafting recipes with a recipe browser and in-game recipe editor.
+commands:
+  recipes:
+    description: Opens the custom recipe browser.
+    aliases: [recipies]
+    usage: /recipes
+  recipycreate:
+    description: Opens the custom recipe editor.
+    usage: /recipycreate
+    permission: cloverrecipes.create
+  customrecipes:
+    description: Admin commands for CloverSMP CustomRecipes.
+    usage: /customrecipes reload|list
+    permission: cloverrecipes.admin
+permissions:
+  cloverrecipes.create:
+    description: Allows creating custom recipes.
+    default: op
+  cloverrecipes.admin:
+    description: Allows managing custom recipes.
+    default: op
